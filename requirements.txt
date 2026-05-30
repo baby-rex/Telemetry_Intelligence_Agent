@@ -1,0 +1,4 @@
+pymongo>=4.6
+openai>=1.30
+click>=8.1
+python-dotenv>=1.0
