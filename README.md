@@ -203,7 +203,3 @@ tests/
 Dockerfile
 run.sh
 ```
-
-## License
-
-Intern assessment submission.
